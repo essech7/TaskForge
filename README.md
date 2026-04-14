@@ -185,5 +185,5 @@ MIT License — feel free to use, modify, and distribute.
 
 ## 👤 Author
 
-Built with ⚡ by **[Your Name]**  
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_USERNAME)
+Built with ⚡ by **[Chaouch Esse]**  
+[GitHub](https://github.com/essech7) · [LinkedIn](https://linkedin.com/in/esse-ch-22860b316)
